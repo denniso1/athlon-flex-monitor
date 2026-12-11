@@ -1,6 +1,6 @@
 {
   "consecutive_failures": 0,
-  "last_heartbeat": "2026-12-09",
+  "last_heartbeat": "2026-12-11",
   "outage_alerted": false,
   "present": [
     "Audi|Q4 e-tron|40 e-tron Advanced Edit. 150kW",
@@ -9,7 +9,6 @@
     "Mercedes-Benz|EQE|EQE 300 Luxury Line auto 4D 180kW",
     "Polestar|Polestar 2|Long Range Single Motor 5D 170kW",
     "Polestar|Polestar 4|Long Range Single Motor 5D 200kW",
-    "Volkswagen|ID.3 NEO|58kWh 140kW Life auto 5D",
     "Volkswagen|ID3|58kWh 150kW Pro Advantage auto 5D",
     "Volkswagen|ID5|BEV 77 kWh 128 kW Pro auto 5D",
     "Volkswagen|ID5|BEV 77 kWh 150 kW Pro auto 5D"
