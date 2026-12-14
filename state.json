@@ -3,13 +3,16 @@
   "last_heartbeat": "2026-12-13",
   "outage_alerted": false,
   "present": [
+    "Audi|A6 e-Tron Avant|e-tron (210kW/286pk) Advanced edition 5D 240kW",
     "Audi|Q4 e-tron|40 e-tron Advanced Edit. 150kW",
     "Audi|Q4 e-tron|40 e-tron Advanced Edition 5D 150kW",
+    "BMW|IX 1|eDrive20 5D 150kW",
     "BMW|i4|i4 M50 5D 400kW",
     "Mercedes-Benz|EQE|EQE 300 Business Edition auto 4D 180kW",
     "Mercedes-Benz|EQE|EQE 300 Luxury Line auto 4D 180kW",
     "Polestar|Polestar 4|Long Range Single Motor 5D 200kW",
     "Volkswagen|ID3|58kWh 150kW Pro Advantage auto 5D",
+    "Volkswagen|ID3|59kWh 150kW Pro Business auto 5D",
     "Volkswagen|ID5|BEV 77 kWh 128 kW Pro auto 5D",
     "Volkswagen|ID5|BEV 77 kWh 150 kW Pro auto 5D"
   ],
