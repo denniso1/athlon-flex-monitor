@@ -3,12 +3,16 @@
   "last_heartbeat": "2026-12-31",
   "outage_alerted": false,
   "present": [
+    "Mercedes-Benz|EQA|EQA 300 AMGLine 4MAT.Busin.Edit.",
     "Mercedes-Benz|EQE|EQE 300 Business Edition 180kW",
     "Mercedes-Benz|EQE|EQE 300 Business Edition auto 4D 180kW",
     "Mercedes-Benz|EQE|EQE 300 Luxury Line auto 4D 180kW",
     "Mercedes-Benz|EQE|EQE 300 Sport Edition auto 4D 180kW",
+    "Polestar|Polestar 2|69kWh Single Motor Standard Range 5D 165kW",
     "Polestar|Polestar 4|Long Range Single Motor 5D 200kW",
     "Volkswagen|ID-Polo|52kWh 155kW Style auto 5D",
+    "Volkswagen|ID.3 NEO|58kWh 140kW Life auto 5D",
+    "Volkswagen|ID.7 Tourer|77 kWh 210 kW Limited Edition Plus 5D",
     "Volkswagen|ID3|58kWh 150kW Pro Advantage auto 5D",
     "Volkswagen|ID3|59kWh 150kW Pro Business auto 5D"
   ],
